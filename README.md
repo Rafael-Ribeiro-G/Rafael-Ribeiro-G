@@ -63,12 +63,12 @@
 ## Projetos em Destaque
 
 <div align="center">
-  <a href="https://github.com/Rafael-Ribeiro-G/InterfaceAndroid" target="_blank">
-    <img src="https://github-readme-stats-psi-smoky-68.vercel.app/api/pin/?username=Rafael-Ribeiro-G&repo=InterfaceAndroid&theme=radical&hide_border=true" />
+  <a href="https://github.com/Rafael-Ribeiro-G/AplicacoesWebs" target="_blank">
+    <img src="https://github-readme-stats-psi-smoky-68.vercel.app/api/pin/?username=Rafael-Ribeiro-G&repo=AplicacoesWebs&theme=radical&hide_border=true" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/Rafael-Ribeiro-G/Mixtape.git" target="_blank">
-    <img src="https://github-readme-stats-psi-smoky-68.vercel.app/api/pin/?username=Rafael-Ribeiro-G&repo=Mixtape&theme=radical&hide_border=true&v=2" />
+  <a href="https://github.com/Rafael-Ribeiro-G/projetoAutomacaoDaSala" target="_blank">
+    <img src="https://github-readme-stats-psi-smoky-68.vercel.app/api/pin/?username=Rafael-Ribeiro-G&repo=projetoAutomacaoDaSala&theme=radical&hide_border=true&v=2" />
   </a>
 </div>
 
